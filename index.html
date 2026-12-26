@@ -1,0 +1,803 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#211811">
+
+    <title>AntiqueAuction | Discover Timeless Treasures</title>
+
+    <meta name="description"
+        content="Explore rare antiques, timeless collectibles and exceptional heritage pieces at AntiqueAuction.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT -->
+    <div class="announcement">
+        <span>THE ART OF COLLECTING</span>
+        <span class="announcement-divider">✦</span>
+        Discover exceptional pieces from around the world.
+        <a href="#auctions">Explore Collection <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                <span class="logo-symbol">
+                    <i class="fa-solid fa-landmark"></i>
+                </span>
+
+                <span class="logo-text">
+                    <strong>ANTIQUE</strong>
+                    <small>AUCTION HOUSE</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Collections</a></li>
+                <li><a href="#auctions">Auctions</a></li>
+                <li><a href="#valuation">Valuation</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <button class="icon-btn" id="themeToggle"
+                    aria-label="Toggle theme">
+                    <i class="fa-regular fa-moon"></i>
+                </button>
+
+                <button class="icon-btn wishlist-nav"
+                    id="watchlistButton" aria-label="Watchlist">
+                    <i class="fa-regular fa-heart"></i>
+                    <span class="count" id="watchCount">0</span>
+                </button>
+
+                <button class="login-btn" id="loginButton">
+                    <i class="fa-regular fa-user"></i>
+                    <span>My Account</span>
+                </button>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+
+            <div class="hero-image"></div>
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+
+                <div class="hero-label">
+                    <span></span>
+                    THE WORLD OF RARE COLLECTIBLES
+                </div>
+
+                <h1>
+                    Some Stories<br>
+                    Are <em>Priceless.</em>
+                </h1>
+
+                <p>
+                    Discover extraordinary antiques, timeless artistry
+                    and remarkable treasures that carry history
+                    into the future.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#auctions" class="btn btn-gold">
+                        EXPLORE AUCTIONS
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#about" class="btn btn-outline">
+                        DISCOVER OUR STORY
+                    </a>
+                </div>
+
+                <div class="hero-bottom">
+
+                    <div class="hero-stat">
+                        <strong>500+</strong>
+                        <span>CURATED TREASURES</span>
+                    </div>
+
+                    <div class="hero-stat">
+                        <strong>25+</strong>
+                        <span>COUNTRIES</span>
+                    </div>
+
+                    <div class="hero-stat">
+                        <strong>100%</strong>
+                        <span>COLLECTOR FOCUSED</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="hero-side-label">
+                EST. 2026 — TIMELESS BY NATURE
+            </div>
+
+        </section>
+
+        <!-- TRUST BAR -->
+        <section class="trust-bar">
+            <div class="container trust-grid">
+
+                <div>
+                    <i class="fa-solid fa-gem"></i>
+                    <span>CURATED COLLECTIONS</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>DOCUMENTATION RECORDS</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-earth-americas"></i>
+                    <span>GLOBAL DISCOVERIES</span>
+                </div>
+
+                <div>
+                    <i class="fa-solid fa-headset"></i>
+                    <span>COLLECTOR SUPPORT</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="section categories-section" id="categories">
+
+            <div class="container">
+
+                <div class="section-top">
+                    <div>
+                        <span class="eyebrow">EXPLORE THE EXTRAORDINARY</span>
+                        <h2>Collections of <em>Distinction.</em></h2>
+                    </div>
+
+                    <a href="#auctions" class="text-link">
+                        VIEW ALL COLLECTIONS
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="category-grid">
+
+                    <button class="category-card"
+                        data-category="Furniture">
+                        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900"
+                            alt="Antique furniture" loading="lazy">
+                        <div class="category-content">
+                            <span>01 / INTERIORS</span>
+                            <h3>Fine Furniture</h3>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                    </button>
+
+                    <button class="category-card"
+                        data-category="Art">
+                        <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=900"
+                            alt="Antique artwork" loading="lazy">
+                        <div class="category-content">
+                            <span>02 / ARTISTRY</span>
+                            <h3>Classic Art</h3>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                    </button>
+
+                    <button class="category-card"
+                        data-category="Jewelry">
+                        <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=900"
+                            alt="Vintage jewelry" loading="lazy">
+                        <div class="category-content">
+                            <span>03 / ADORNMENT</span>
+                            <h3>Fine Jewelry</h3>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                    </button>
+
+                    <button class="category-card"
+                        data-category="Books">
+                        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=900"
+                            alt="Antique books" loading="lazy">
+                        <div class="category-content">
+                            <span>04 / LITERATURE</span>
+                            <h3>Rare Books</h3>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </div>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- AUCTIONS -->
+        <section class="section auction-section" id="auctions">
+
+            <div class="container">
+
+                <div class="section-top">
+                    <div>
+                        <span class="eyebrow">THE COLLECTOR'S EDITION</span>
+                        <h2>Exceptional <em>Finds.</em></h2>
+                        <p class="section-subtitle">
+                            Explore carefully presented pieces with
+                            distinctive character and heritage.
+                        </p>
+                    </div>
+
+                    <div class="auction-live">
+                        <span class="live-dot"></span>
+                        COLLECTION OPEN
+                    </div>
+                </div>
+
+                <!-- SEARCH AND FILTER -->
+                <div class="filter-panel">
+
+                    <div class="search-box">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input type="search" id="searchInput"
+                            placeholder="Search treasures, origins, categories...">
+                    </div>
+
+                    <select id="categoryFilter">
+                        <option value="All">All Categories</option>
+                        <option value="Furniture">Furniture</option>
+                        <option value="Art">Art</option>
+                        <option value="Jewelry">Jewelry</option>
+                        <option value="Books">Books</option>
+                    </select>
+
+                    <select id="eraFilter">
+                        <option value="All">All Eras</option>
+                        <option value="18th Century">18th Century</option>
+                        <option value="19th Century">19th Century</option>
+                        <option value="20th Century">20th Century</option>
+                    </select>
+
+                    <select id="sortFilter">
+                        <option value="default">Featured</option>
+                        <option value="low">Price: Low to High</option>
+                        <option value="high">Price: High to Low</option>
+                    </select>
+
+                </div>
+
+                <div class="results-line">
+                    <span id="resultCount">Our Collection</span>
+                    <button id="clearFilters">CLEAR FILTERS ×</button>
+                </div>
+
+                <div class="product-grid" id="productGrid"></div>
+
+                <div class="empty-message hidden" id="emptyMessage">
+                    <i class="fa-solid fa-box-open"></i>
+                    <h3>No treasures found</h3>
+                    <p>Try changing your search or filters.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EDITORIAL BANNER -->
+        <section class="editorial-banner">
+
+            <div class="editorial-overlay"></div>
+
+            <div class="container editorial-content">
+
+                <span class="eyebrow light-eyebrow">
+                    BEYOND THE ORDINARY
+                </span>
+
+                <h2>
+                    Objects of Yesterday.<br>
+                    <em>Stories for Tomorrow.</em>
+                </h2>
+
+                <p>
+                    Every antique holds a story. Discover the craftsmanship,
+                    character and heritage behind remarkable objects.
+                </p>
+
+                <a href="#about" class="btn btn-gold">
+                    EXPLORE OUR HERITAGE
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- VALUATION -->
+        <section class="section valuation-section" id="valuation">
+
+            <div class="container valuation-layout">
+
+                <div class="valuation-info">
+
+                    <span class="eyebrow">KNOW WHAT YOU OWN</span>
+
+                    <h2>
+                        Every Treasure<br>
+                        Has a <em>Value.</em>
+                    </h2>
+
+                    <p>
+                        Share the details of your antique and receive
+                        a preliminary illustrative valuation estimate.
+                    </p>
+
+                    <div class="benefit-list">
+
+                        <div>
+                            <i class="fa-solid fa-check"></i>
+                            Easy item submission
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-check"></i>
+                            Category-based assessment
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-check"></i>
+                            Instant demonstration estimate
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-check"></i>
+                            Saved valuation history
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="valuation-card">
+
+                    <div class="form-heading">
+                        <span>01 — VALUATION REQUEST</span>
+                        <h3>Tell Us About Your Antique</h3>
+                        <p>Complete the details below.</p>
+                    </div>
+
+                    <form id="valuationForm">
+
+                        <label for="valuationName">Your Name</label>
+                        <input type="text" id="valuationName"
+                            placeholder="Full name" required>
+
+                        <label for="valuationItem">Antique Name</label>
+                        <input type="text" id="valuationItem"
+                            placeholder="What would you like valued?" required>
+
+                        <div class="form-row">
+
+                            <div>
+                                <label for="valuationCategory">Category</label>
+                                <select id="valuationCategory" required>
+                                    <option value="">Select</option>
+                                    <option>Furniture</option>
+                                    <option>Art</option>
+                                    <option>Jewelry</option>
+                                    <option>Books</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="valuationAge">Period</label>
+                                <select id="valuationAge" required>
+                                    <option value="">Select</option>
+                                    <option>18th Century</option>
+                                    <option>19th Century</option>
+                                    <option>20th Century</option>
+                                    <option>Unknown</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+                        <label for="valuationCondition">Condition</label>
+                        <select id="valuationCondition" required>
+                            <option value="">Choose condition</option>
+                            <option>Excellent</option>
+                            <option>Good</option>
+                            <option>Fair</option>
+                            <option>Restoration Required</option>
+                        </select>
+
+                        <button type="submit" class="btn btn-dark full-btn">
+                            GENERATE ESTIMATE
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </form>
+
+                    <div id="valuationResult" class="result-box hidden"></div>
+
+                    <small class="form-note">
+                        Demonstration estimate only. Not a certified appraisal.
+                    </small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CERTIFICATE -->
+        <section class="certificate-section">
+
+            <div class="container certificate-layout">
+
+                <div class="certificate-icon">
+                    <i class="fa-solid fa-certificate"></i>
+                </div>
+
+                <div class="certificate-info">
+                    <span class="eyebrow light-eyebrow">
+                        COLLECTION RECORDS
+                    </span>
+                    <h2>Discover the <em>Provenance.</em></h2>
+                    <p>
+                        Look up sample certificate records associated
+                        with items in this demonstration marketplace.
+                    </p>
+                </div>
+
+                <form id="verifyForm" class="verify-form">
+                    <input type="text" id="certificateInput"
+                        placeholder="Enter certificate ID"
+                        required>
+
+                    <button class="btn btn-gold" type="submit">
+                        LOOK UP
+                    </button>
+
+                    <div id="verifyResult" class="verify-result"></div>
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- COLLECTOR DASHBOARD -->
+        <section class="section dashboard-section" id="dashboard">
+
+            <div class="container">
+
+                <div class="section-top">
+                    <div>
+                        <span class="eyebrow">YOUR PRIVATE COLLECTION</span>
+                        <h2>Collector <em>Dashboard.</em></h2>
+                    </div>
+
+                    <span class="collector-name" id="dashboardUser">
+                        Guest Collector
+                    </span>
+                </div>
+
+                <div class="dashboard-stats">
+
+                    <div class="stat-card">
+                        <i class="fa-regular fa-heart"></i>
+                        <span>Saved Items</span>
+                        <strong id="dashboardWatch">0</strong>
+                    </div>
+
+                    <div class="stat-card">
+                        <i class="fa-solid fa-gavel"></i>
+                        <span>My Bids</span>
+                        <strong id="dashboardBids">0</strong>
+                    </div>
+
+                    <div class="stat-card">
+                        <i class="fa-solid fa-trophy"></i>
+                        <span>Auctions Won</span>
+                        <strong id="dashboardWon">0</strong>
+                    </div>
+
+                    <div class="stat-card">
+                        <i class="fa-solid fa-box"></i>
+                        <span>My Listings</span>
+                        <strong id="sellerCount">0</strong>
+                    </div>
+
+                </div>
+
+                <div class="dashboard-columns">
+
+                    <div class="dashboard-panel">
+                        <div class="panel-heading">
+                            <h3>Saved Treasures</h3>
+                            <i class="fa-regular fa-heart"></i>
+                        </div>
+                        <div id="watchlistItems">
+                            <p class="muted">No saved items yet.</p>
+                        </div>
+                    </div>
+
+                    <div class="dashboard-panel">
+                        <div class="panel-heading">
+                            <h3>Bidding Activity</h3>
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                        <div id="bidHistory">
+                            <p class="muted">No bidding activity yet.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SELLER -->
+        <section class="seller-section">
+
+            <div class="container seller-layout">
+
+                <div>
+                    <span class="eyebrow">HAVE SOMETHING EXTRAORDINARY?</span>
+
+                    <h2>
+                        Give Your Antique<br>
+                        a New <em>Chapter.</em>
+                    </h2>
+
+                    <p>
+                        Introduce your collectible to a community
+                        of antique enthusiasts and discover new opportunities.
+                    </p>
+
+                    <button class="btn btn-gold" id="sellerButton">
+                        LIST YOUR ANTIQUE
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <div class="seller-visual">
+                    <i class="fa-solid fa-landmark"></i>
+                    <span>THE SELLER'S STUDIO</span>
+                    <h3>Your Collection Deserves an Audience.</h3>
+                    <p>Showcase your heritage pieces.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+
+            <div class="container about-layout">
+
+                <div class="about-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200"
+                        alt="Elegant antique-inspired interior"
+                        loading="lazy">
+
+                    <div class="image-caption">
+                        <strong>TIMELESS</strong>
+                        <span>BY NATURE</span>
+                    </div>
+                </div>
+
+                <div class="about-content">
+
+                    <span class="eyebrow">OUR PHILOSOPHY</span>
+
+                    <h2>
+                        Preserving the<br>
+                        Beauty of <em>History.</em>
+                    </h2>
+
+                    <p>
+                        AntiqueAuction celebrates the character and
+                        craftsmanship of objects that have stood the
+                        test of time.
+                    </p>
+
+                    <p>
+                        Our digital marketplace brings together
+                        collectors, sellers and enthusiasts in one
+                        elegant destination for discovering heritage pieces.
+                    </p>
+
+                    <a href="#categories" class="text-link">
+                        EXPLORE THE COLLECTION
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+
+            <div class="container contact-layout">
+
+                <div class="contact-info">
+
+                    <span class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</span>
+
+                    <h2>
+                        Begin a <em>Conversation.</em>
+                    </h2>
+
+                    <p>
+                        Questions about collections, listings or
+                        your collector experience? Send us a message.
+                    </p>
+
+                    <div class="contact-detail">
+                        <i class="fa-regular fa-envelope"></i>
+                        <span>hello@antiqueauction.example</span>
+                    </div>
+
+                    <div class="contact-detail">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>India · Digital Auction Marketplace</span>
+                    </div>
+
+                </div>
+
+                <form class="contact-form" id="contactForm">
+
+                    <input type="text" id="contactName"
+                        placeholder="Your name" required>
+
+                    <input type="email" id="contactEmail"
+                        placeholder="Email address" required>
+
+                    <input type="text" id="contactSubject"
+                        placeholder="Subject" required>
+
+                    <textarea id="contactMessage" rows="5"
+                        placeholder="Tell us how we can help..." required></textarea>
+
+                    <button type="submit" class="btn btn-dark">
+                        SEND MESSAGE
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="#home" class="logo footer-logo">
+                    <span class="logo-symbol">
+                        <i class="fa-solid fa-landmark"></i>
+                    </span>
+
+                    <span class="logo-text">
+                        <strong>ANTIQUE</strong>
+                        <small>AUCTION HOUSE</small>
+                    </span>
+                </a>
+
+                <p>
+                    A digital destination for timeless treasures,
+                    heritage collections and passionate collectors.
+                </p>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                </div>
+
+            </div>
+
+            <div>
+                <h4>Explore</h4>
+                <a href="#categories">Collections</a>
+                <a href="#auctions">Auctions</a>
+                <a href="#valuation">Valuation</a>
+                <a href="#dashboard">Dashboard</a>
+            </div>
+
+            <div>
+                <h4>Marketplace</h4>
+                <a href="#sellerButton" id="footerSeller">Sell an Antique</a>
+                <a href="#auctions">Discover Treasures</a>
+                <a href="#contact">Support</a>
+                <a href="#about">Our Story</a>
+            </div>
+
+            <div>
+                <h4>Account</h4>
+                <button class="footer-link" id="footerLogin">
+                    Sign In
+                </button>
+                <button class="footer-link" id="footerWatchlist">
+                    My Watchlist
+                </button>
+                <a href="#dashboard">My Collection</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom container">
+            <span>© 2026 AntiqueAuction. All rights reserved.</span>
+            <span>WD-AUC-005 · Designed with timeless elegance.</span>
+        </div>
+
+    </footer>
+
+    <!-- MODAL -->
+    <div class="modal" id="mainModal"
+        role="dialog" aria-modal="true" aria-hidden="true">
+
+        <div class="modal-content">
+
+            <button class="modal-close" id="closeModal"
+                aria-label="Close">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div id="modalBody"></div>
+
+        </div>
+
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast" role="status"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
